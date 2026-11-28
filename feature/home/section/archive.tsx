@@ -226,6 +226,11 @@ function EntryRow({
         )}
       >
         {item.title}
+        {entry.categoryId === "competitions" && (
+          <span className="block text-sm font-normal text-muted-foreground md:hidden">
+            {item.description}
+          </span>
+        )}
       </span>
       <span className="hidden md:block flex-1 truncate text-end text-sm text-muted-foreground">
         {item.description}
