@@ -166,43 +166,31 @@ export const Projects_en: Project[] = [
     ],
   },
   {
-    slug: "cite-for-all",
-    title: "cite for all",
+    slug: "mm2t",
+    title: "MM2T",
     description:
-      "A research workflow that pairs provider-backed literature lookup with citation-format conversion, reducing verification risk and repetitive reformatting across journal requirements.",
-    picture: "https://opengraph.githubassets.com/1/yuzen9622/cite-for-all",
+      "A macOS menu bar app that turns meetings into speaker-labeled transcripts and summaries.",
+    picture: "/project/mm2t-en.webp",
     datetime: "2026",
-    tech: [
-      "Next.js",
-      "React",
-      "TypeScript",
-      "Tailwind CSS",
-      "PostgreSQL",
-    ],
-    github: "https://github.com/yuzen9622/cite-for-all",
-    demo: "https://citation.yuzen.dev",
+    tech: ["Swift", "SwiftUI", "Core Audio"],
+    github: "https://github.com/yuzen9622/mm2t",
     intro:
-      "While organizing literature, I wanted a workflow that could reduce the risk of fabricated or nonexistent references in AI-rich research and avoid repetitive reformatting for different journals. cite-for-all combines provider-backed exact DOI or title matching with citation conversion; this matching helps reduce risk rather than guaranteeing every reference.",
+      "MM2T detects a meeting and asks whether to record. After the call, you can see who said what and jump from a decision or action item to the moment it was discussed.",
     highlights: [
       {
-        title: "Research-integrity motivation",
+        title: "Meeting detection",
         description:
-          "Built from a need to organize literature more safely in an AI-rich workflow, it addresses the risk of fabricated or nonexistent references without claiming to eliminate it.",
+          "Start recording from the menu bar prompt when a Meet, Teams, Zoom, or Webex call begins.",
       },
       {
-        title: "Provider-backed exact matching",
+        title: "Speaker identification",
         description:
-          "Exact DOI or title matching through DOI.org, Crossref, and DataCite helps reduce the risk of incorrect reference data.",
+          "Separate microphone and call audio tracks help distinguish speakers. Naming a speaker lets MM2T recognize them in later meetings.",
       },
       {
-        title: "Formats and resilient batches",
+        title: "Timestamped summaries",
         description:
-          "Converts up to 30 items into seven citation formats. Partial failures preserve successful results rather than discarding the whole batch.",
-      },
-      {
-        title: "Export and optional workspaces",
-        description:
-          "Results can be copied or exported as TXT or BibTeX; conversion works anonymously, with optional private projects for signed-in users.",
+          "Review decisions, discussion points, and action items alongside the transcript.",
       },
     ],
   },

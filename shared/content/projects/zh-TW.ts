@@ -163,43 +163,31 @@ export const Projects_zhTW: Project[] = [
     ],
   },
   {
-    slug: "cite-for-all",
-    title: "cite for all",
+    slug: "mm2t",
+    title: "MM2T",
     description:
-      "結合資料提供者支援的文獻查找與引用格式轉換，協助研究流程降低查核風險及不同期刊格式反覆調整的工具。",
-    picture: "https://opengraph.githubassets.com/1/yuzen9622/cite-for-all",
+      "常駐 macOS 選單列的會議記錄工具，會後自動整理出標示說話者的逐字稿與摘要。",
+    picture: "/project/mm2t.webp",
     datetime: "2026",
- tech: [
-      "Next.js",
-      "React 19",
-      "TypeScript",
-      "Tailwind CSS",
-      "PostgreSQL",
-    ],
-    github: "https://github.com/yuzen9622/cite-for-all",
-    demo: "https://citation.yuzen.dev",
+    tech: ["Swift", "SwiftUI", "Core Audio"],
+    github: "https://github.com/yuzen9622/mm2t",
     intro:
-      "整理文獻時，我希望在 AI 輔助研究流程中降低虛構或不存在文獻的風險，也減少因不同期刊格式而重複轉換的工作。cite-for-all 將資料提供者支援的 DOI 或標題精確比對與格式轉換結合；這類比對可協助降低風險，但不保證涵蓋所有情況。",
+      "MM2T 偵測到會議時會詢問是否錄音。會後可以查看每位與會者的發言，也能從摘要的時間點回到討論現場，核對決議與待辦事項。",
     highlights: [
       {
-        title: "研究誠信的開發動機",
+        title: "會議偵測",
         description:
-          "源於在 AI 輔助研究中更穩妥地整理文獻的需求，面對虛構或不存在文獻的風險，但不宣稱能完全排除。",
+          "使用 Meet、Teams、Zoom 或 Webex 開會時，可直接從提示開始錄音。",
       },
       {
-        title: "資料提供者支援的精確比對",
+        title: "辨識說話者",
         description:
-          "透過 DOI.org、Crossref 與 DataCite 進行 DOI 或標題精確比對，協助降低引用資料錯誤的風險。",
+          "分軌錄製麥克風與通話音訊。為說話者命名後，下次開會時可透過聲紋辨識同一個人。",
       },
       {
-        title: "七種格式與具韌性的批次轉換",
+        title: "附時間點的摘要",
         description:
-          "支援最多 30 筆、七種引用格式的批次轉換；部分項目失敗時仍保留成功結果。",
-      },
-      {
-        title: "匯出與可選私有工作區",
-        description:
-          "可複製結果或匯出 TXT、BibTeX；無需帳號即可轉換，登入後可選擇使用私有專案。",
+          "依決議、討論重點與待辦事項整理會議內容，方便對照逐字稿。",
       },
     ],
   },
