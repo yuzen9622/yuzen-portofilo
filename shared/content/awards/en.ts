@@ -117,4 +117,18 @@ export const Awards_en = [
 		date: "2026-06-26",
 		id: "20260626-nstc-project",
 	},
+	{
+		id: "202607-cross-strait-maker",
+		title: "11th Cross-Strait Maker Competition",
+		description: "Third Prize",
+		date: "2026-07",
+		image: "/awards/cross-strait-maker.webp",
+	},
+	{
+		id: "20261107-innoserve",
+		title: "31st Information Application Service Innovation Competition",
+		description: "Honorable Mention",
+		date: "2026-11-07",
+		image: "/awards/innoserve.webp",
+	},
 ];

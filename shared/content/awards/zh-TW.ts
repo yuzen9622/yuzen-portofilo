@@ -116,4 +116,18 @@ export const Awards_zhTW = [
 		date: "2026-06-26",
 		id: "20260626-nstc-project",
 	},
+	{
+		id: "202607-cross-strait-maker",
+		title: "第十一屆海峽兩岸創客大賽",
+		description: "三等獎",
+		date: "2026-07",
+		image: "/awards/cross-strait-maker.webp",
+	},
+	{
+		id: "20261107-innoserve",
+		title: "第31屆資訊應用服務創新競賽",
+		description: "佳作",
+		date: "2026-11-07",
+		image: "/awards/innoserve.webp",
+	},
 ];
